@@ -1,0 +1,791 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B.S.R. Engineering Works — CNC Machining &amp; Precision Engineering | Bhiwadi, India</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#101C2C',
+        'on-deep-navy': '#FFFFFF',
+        'charcoal': '#171C23',
+        'on-charcoal': '#FFFFFF',
+        'industrial-orange': '#F28C28',
+        'on-industrial-orange': '#101C2C',
+        'industrial-orange-hover': '#D8780F',
+        'metallic-grey': '#AEB7C2',
+        'on-metallic-grey': '#101C2C',
+        'surface': '#FFFFFF',
+        'on-surface': '#101C2C',
+        'surface-container-low': '#F4F6F9',
+        'surface-container': '#E6EBF2',
+        'surface-container-high': '#DEE2EC',
+        'on-surface-variant': '#3C4759',
+        'outline': '#6C788B',
+        'outline-variant': '#AEB7C2',
+        'dark-surface': '#101C2C',
+        'dark-surface-elevated': '#1E2A3B',
+        'on-dark-surface': '#FFFFFF',
+        'on-dark-surface-variant': '#AEB7C2',
+        'dark-outline': '#253142',
+        'success': '#1E7E48',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '56px',
+        'section-md': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-mono': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    .technical-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(174, 183, 194, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(174, 183, 194, 0.08) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SECTION 1 — NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-deep-navy border-b border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-24 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 group">
+          <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-sm bg-industrial-orange flex items-center justify-center text-on-industrial-orange shrink-0 transition-transform duration-state-change group-hover:scale-105">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 4H14L20 10V20H4V4Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter"></path>
+              <circle cx="11" cy="13" r="3" stroke="currentColor" stroke-width="2.2"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-0.5 min-w-0">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-deep-navy tracking-wide uppercase">
+              B.S.R. ENGINEERING WORKS
+            </span>
+            <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface-variant tracking-wider">
+              BHIWADI, INDIA
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-10">
+          <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-on-deep-navy hover:text-industrial-orange transition-colors duration-state-change ease-state-change">Home</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy transition-colors duration-state-change ease-state-change">About Us</a>
+          <a href="#services" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy transition-colors duration-state-change ease-state-change">Services</a>
+          <a href="#infrastructure" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy transition-colors duration-state-change ease-state-change">Infrastructure</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange hover:bg-industrial-orange-hover shadow-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get a Quote</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-dark-outline bg-dark-surface-elevated text-on-dark-surface hover:border-metallic-grey transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden bg-charcoal border-t border-dark-outline px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-on-deep-navy py-1">Home</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy py-1">About Us</a>
+          <a href="#services" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy py-1">Services</a>
+          <a href="#infrastructure" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy py-1">Infrastructure</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-dark-surface-variant hover:text-on-deep-navy py-1">Contact</a>
+          <a href="#contact" class="mt-2 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get a Quote</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 2 — HERO -->
+      <section id="home" class="relative bg-deep-navy overflow-hidden">
+        <!-- Background Image -->
+        <img src="images/image_1.png" alt="CNC machining center operating inside a modern industrial manufacturing facility" class="absolute inset-0 w-full h-full object-cover object-center">
+        <!-- Directional Dark Navy Scrim for High Contrast + Clear Machine Visibility -->
+        <div class="absolute inset-0 bg-deep-navy/80 md:bg-transparent md:bg-gradient-to-r md:from-deep-navy/95 md:via-deep-navy/75 md:to-deep-navy/45"></div>
+        <div class="absolute inset-0 technical-grid-bg pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-28 md:py-40 lg:py-48">
+          <div class="max-w-3xl flex flex-col gap-gutter-xl">
+            <div class="inline-flex items-center gap-2.5 self-start px-3.5 py-2 rounded-sm bg-charcoal border border-dark-outline">
+              <span class="w-2 h-2 rounded-full bg-industrial-orange"></span>
+              <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface uppercase">
+                CNC Machining &amp; Precision Job-Work • Bhiwadi
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-lg">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-deep-navy text-balance">
+                Precision Engineering. Reliable Manufacturing.
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-deep-navy/90 max-w-2xl text-pretty">
+                Delivering professional CNC machining and engineering job-work solutions with a focus on quality, precision and reliability.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <a href="#services" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-sm bg-industrial-orange text-on-industrial-orange hover:bg-industrial-orange-hover shadow-md transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Our Services</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-7 py-4 rounded-sm border border-metallic-grey bg-deep-navy/85 text-on-deep-navy hover:bg-charcoal hover:border-on-deep-navy transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Contact Us</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 — ABOUT US -->
+      <section id="about" class="bg-surface py-section-md md:py-24 lg:py-28 border-b border-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <!-- Left: Workshop Photography with Subtle Orange Architectural Accent -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-md overflow-hidden border border-outline-variant bg-surface-container shadow-sm">
+                <img src="images/image_2.png" alt="Precision engineering workshop floor at B.S.R. Engineering Works in Bhiwadi" class="w-full aspect-[4/3] object-cover">
+                <div class="h-1 w-full bg-industrial-orange"></div>
+              </div>
+            </div>
+
+            <!-- Right: Company Introduction -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant uppercase tracking-wider border-l-2 border-industrial-orange pl-2.5">
+                  About Us
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                  Engineering Excellence You Can Rely On
+                </h2>
+                <div class="w-16 h-1 bg-industrial-orange"></div>
+              </div>
+
+              <div class="flex flex-col gap-5 max-w-prose">
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+                  Based in Bhiwadi, India, B.S.R. Engineering Works provides CNC machining, precision engineering, and industrial job-work services for manufacturing businesses and industrial clients.
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Our workshop is structured around disciplined machining practices, clean dimensional control, and dependable turnaround—supporting both recurring production batches and specialized engineering requirements.
+                </p>
+              </div>
+
+              <div class="pt-1">
+                <a href="#infrastructure" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-sm bg-deep-navy text-on-deep-navy hover:bg-charcoal transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Discover More</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 — OUR SERVICES -->
+      <section id="services" class="bg-surface-container-low py-section-md md:py-24 lg:py-28 border-b border-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant uppercase tracking-wider border-l-2 border-industrial-orange pl-2.5">
+                Our Services
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                Core Machining &amp; Engineering Capabilities
+              </h2>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-sm">
+              Proposed service categories tailored to industrial drawings, material specifications, and batch requirements.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+            <!-- Service 1: CNC Machining -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-transform transition-colors duration-card-hover ease-card-hover hover:-translate-y-1.5 hover:border-deep-navy hover:shadow-md">
+              <div class="h-64 w-full overflow-hidden bg-surface-container">
+                <img src="images/image_3.png" alt="CNC Machining spindle cutting precision metal component" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <div class="p-7 flex flex-col gap-3 flex-1">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">CNC Machining</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
+                  Controlled milling and turning operations for industrial metals, delivering repeatable accuracy across single prototypes and batch runs.
+                </p>
+                <div class="pt-3 border-t border-surface-container flex items-center justify-between">
+                  <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md text-deep-navy group-hover:text-industrial-orange-hover transition-colors duration-state-change">Request Service</a>
+                  <span class="material-symbols-outlined text-[18px] text-deep-navy group-hover:text-industrial-orange-hover transition-transform duration-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Service 2: Precision Job Work -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-transform transition-colors duration-card-hover ease-card-hover hover:-translate-y-1.5 hover:border-deep-navy hover:shadow-md">
+              <div class="h-64 w-full overflow-hidden bg-surface-container">
+                <img src="images/image_4.png" alt="Precision turned shafts, collars, and threaded bushings" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <div class="p-7 flex flex-col gap-3 flex-1">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Precision Job Work</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
+                  Dedicated contract machining and secondary finishing executed strictly to client blueprints and dimensional tolerances.
+                </p>
+                <div class="pt-3 border-t border-surface-container flex items-center justify-between">
+                  <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md text-deep-navy group-hover:text-industrial-orange-hover transition-colors duration-state-change">Request Service</a>
+                  <span class="material-symbols-outlined text-[18px] text-deep-navy group-hover:text-industrial-orange-hover transition-transform duration-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Service 3: Engineering Solutions -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-transform transition-colors duration-card-hover ease-card-hover hover:-translate-y-1.5 hover:border-deep-navy hover:shadow-md">
+              <div class="h-64 w-full overflow-hidden bg-surface-container">
+                <img src="images/image_5.png" alt="Engineer inspecting machined steel housing with digital caliper" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <div class="p-7 flex flex-col gap-3 flex-1">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Engineering Solutions</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
+                  Practical manufacturability support, process planning, and fixture design to optimize component consistency.
+                </p>
+                <div class="pt-3 border-t border-surface-container flex items-center justify-between">
+                  <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md text-deep-navy group-hover:text-industrial-orange-hover transition-colors duration-state-change">Request Service</a>
+                  <span class="material-symbols-outlined text-[18px] text-deep-navy group-hover:text-industrial-orange-hover transition-transform duration-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Service 4: Custom Components -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-transform transition-colors duration-card-hover ease-card-hover hover:-translate-y-1.5 hover:border-deep-navy hover:shadow-md">
+              <div class="h-64 w-full overflow-hidden bg-surface-container">
+                <img src="images/image_6.png" alt="Custom-machined precision metal flanges, manifolds, and brackets" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <div class="p-7 flex flex-col gap-3 flex-1">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Custom Components</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
+                  Custom-fabricated flanges, manifolds, shafts, and mechanical sub-assemblies built for demanding industrial environments.
+                </p>
+                <div class="pt-3 border-t border-surface-container flex items-center justify-between">
+                  <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md text-deep-navy group-hover:text-industrial-orange-hover transition-colors duration-state-change">Request Service</a>
+                  <span class="material-symbols-outlined text-[18px] text-deep-navy group-hover:text-industrial-orange-hover transition-transform duration-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 — WHY CHOOSE US -->
+      <section class="bg-charcoal py-section-md md:py-24 lg:py-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-12">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-mono" class="font-body text-label-mono text-industrial-orange uppercase tracking-wider border-l-2 border-industrial-orange pl-2.5">
+              Why Choose Us
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-charcoal text-balance">
+              Built on Precision. Driven by Quality.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+            <!-- Pillar 1: Quality Focus -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col gap-5 p-8 bg-dark-surface-elevated border border-dark-outline hover:border-industrial-orange rounded-md h-full transition-colors duration-card-hover">
+              <div class="flex items-center justify-between">
+                <div class="w-12 h-12 rounded-sm bg-deep-navy border border-dark-outline flex items-center justify-center text-industrial-orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div class="w-8 h-0.5 bg-dark-outline group-hover:bg-industrial-orange transition-colors duration-card-hover"></div>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-dark-surface">
+                Quality Focus
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant text-pretty">
+                Systematic in-process checks and final dimensional verification to ensure every part meets drawing requirements.
+              </p>
+            </article>
+
+            <!-- Pillar 2: Precision Work -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col gap-5 p-8 bg-dark-surface-elevated border border-dark-outline hover:border-industrial-orange rounded-md h-full transition-colors duration-card-hover">
+              <div class="flex items-center justify-between">
+                <div class="w-12 h-12 rounded-sm bg-deep-navy border border-dark-outline flex items-center justify-center text-industrial-orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="8"></circle>
+                    <line x1="12" y1="2" x2="12" y2="6"></line>
+                    <line x1="12" y1="18" x2="12" y2="22"></line>
+                    <line x1="2" y1="12" x2="6" y2="12"></line>
+                    <line x1="18" y1="12" x2="22" y2="12"></line>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="w-8 h-0.5 bg-dark-outline group-hover:bg-industrial-orange transition-colors duration-card-hover"></div>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-dark-surface">
+                Precision Work
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant text-pretty">
+                Clean surface finishes, accurate toolpath execution, and consistent repeatability across complex geometries.
+              </p>
+            </article>
+
+            <!-- Pillar 3: Reliable Service -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col gap-5 p-8 bg-dark-surface-elevated border border-dark-outline hover:border-industrial-orange rounded-md h-full transition-colors duration-card-hover">
+              <div class="flex items-center justify-between">
+                <div class="w-12 h-12 rounded-sm bg-deep-navy border border-dark-outline flex items-center justify-center text-industrial-orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15.5 14"></polyline>
+                  </svg>
+                </div>
+                <div class="w-8 h-0.5 bg-dark-outline group-hover:bg-industrial-orange transition-colors duration-card-hover"></div>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-dark-surface">
+                Reliable Service
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant text-pretty">
+                Clear production scheduling and dependable delivery commitments designed to keep your supply chain moving.
+              </p>
+            </article>
+
+            <!-- Pillar 4: Customer Commitment -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col gap-5 p-8 bg-dark-surface-elevated border border-dark-outline hover:border-industrial-orange rounded-md h-full transition-colors duration-card-hover">
+              <div class="flex items-center justify-between">
+                <div class="w-12 h-12 rounded-sm bg-deep-navy border border-dark-outline flex items-center justify-center text-industrial-orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </div>
+                <div class="w-8 h-0.5 bg-dark-outline group-hover:bg-industrial-orange transition-colors duration-card-hover"></div>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-dark-surface">
+                Customer Commitment
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant text-pretty">
+                Direct technical communication and responsive support from initial quotation through final dispatch.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 — INFRASTRUCTURE -->
+      <section id="infrastructure" class="bg-surface py-section-md md:py-24 lg:py-28 border-b border-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant uppercase tracking-wider border-l-2 border-industrial-orange pl-2.5">
+                Infrastructure
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                Machining Bay &amp; Workshop Facilities
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+              Inside our Bhiwadi manufacturing facility—equipped for CNC turning, milling, component finishing, and dimensional inspection.
+            </p>
+          </div>
+
+          <!-- Asymmetric Masonry-Style Industrial Gallery -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+            <!-- Main Large Factory Photograph (Spans 7 cols & 2 rows on desktop) -->
+            <figure class="lg:col-span-7 lg:row-span-2 flex flex-col rounded-md overflow-hidden border border-outline-variant bg-surface-container group">
+              <div class="flex-1 min-h-80 overflow-hidden">
+                <img src="images/image_7.png" alt="CNC machining bay inside B.S.R. Engineering Works facility" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <figcaption class="px-6 py-4 bg-deep-navy border-t border-dark-outline flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-deep-navy">CNC Production Bay</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-surface-variant">Aligned turning and milling centers for batch production</span>
+                </div>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-industrial-orange shrink-0">MACHINING FLOOR</span>
+              </figcaption>
+            </figure>
+
+            <!-- Top-Right Card -->
+            <figure class="lg:col-span-5 flex flex-col rounded-md overflow-hidden border border-outline-variant bg-surface-container group">
+              <div class="h-64 overflow-hidden">
+                <img src="images/image_8.png" alt="Precision metrology inspection bench with micrometers and surface plate" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <figcaption class="px-5 py-4 bg-deep-navy border-t border-dark-outline flex items-center justify-between gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-deep-navy">Quality Inspection</span>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface-variant">METROLOGY</span>
+              </figcaption>
+            </figure>
+
+            <!-- Bottom-Right Card -->
+            <figure class="lg:col-span-5 flex flex-col rounded-md overflow-hidden border border-outline-variant bg-surface-container group">
+              <div class="h-64 overflow-hidden">
+                <img src="images/image_9.png" alt="Precision-milled steel valve blocks and metal components" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <figcaption class="px-5 py-4 bg-deep-navy border-t border-dark-outline flex items-center justify-between gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-deep-navy">Finished Metal Components</span>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface-variant">PRECISION PARTS</span>
+              </figcaption>
+            </figure>
+
+            <!-- Bottom 2-Column Balanced Row -->
+            <figure class="lg:col-span-6 flex flex-col rounded-md overflow-hidden border border-outline-variant bg-surface-container group">
+              <div class="h-72 overflow-hidden">
+                <img src="images/image_3.png" alt="Active CNC milling spindle cutting industrial aluminum" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <figcaption class="px-5 py-4 bg-surface-container-low border-t border-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Multi-Axis Machining Process</span>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant">CNC MILLING</span>
+              </figcaption>
+            </figure>
+
+            <figure class="lg:col-span-6 flex flex-col rounded-md overflow-hidden border border-outline-variant bg-surface-container group">
+              <div class="h-72 overflow-hidden">
+                <img src="images/image_2.png" alt="Organized workshop interior and machine alignment" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+              </div>
+              <figcaption class="px-5 py-4 bg-surface-container-low border-t border-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Bhiwadi Workshop Interior</span>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant">FACILITY</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7 — CONTACT / GET A QUOTE -->
+      <section id="contact" class="bg-surface-container-low py-section-md md:py-24 lg:py-28">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <!-- Left Column: Info & Direct Contact -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-surface-variant uppercase tracking-wider border-l-2 border-industrial-orange pl-2.5">
+                  Get a Quote
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                  Have a Project in Mind?
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Share your engineering requirements, component drawings, or job-work volume with our team in Bhiwadi. We will review your specifications and respond promptly.
+                </p>
+              </div>
+
+              <!-- Scannable Editable Contact Details -->
+              <div class="flex flex-col bg-surface border border-outline-variant rounded-md divide-y divide-surface-container">
+                <div class="flex items-start gap-4 p-5">
+                  <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-outline-variant flex items-center justify-center text-deep-navy shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Workshop Location</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                      RIICO Industrial Area, Bhiwadi, District Alwar, Rajasthan 301019, India
+                    </span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5">
+                  <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-outline-variant flex items-center justify-center text-deep-navy shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Phone</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">
+                      +91 98XXX XXXXX (Editable)
+                    </span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5">
+                  <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-outline-variant flex items-center justify-center text-deep-navy shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+                  </div>
+                  <div class="flex flex-col gap-1 min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Email</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface break-words">
+                      enquiry@bsrengineeringworks.in (Editable)
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-5 bg-surface-container-low">
+                  <!-- COMPONENT: button-with-icon -->
+                  <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm bg-deep-navy text-on-deep-navy hover:bg-charcoal transition-colors duration-state-change ease-state-change shadow-sm">
+                    <span class="material-symbols-outlined text-industrial-orange" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Chat on WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Enquiry Form -->
+            <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-md p-7 md:p-10 shadow-sm">
+              <form id="enquiry-form" class="flex flex-col gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <!-- Name -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Name</span>
+                    <input type="text" name="name" required placeholder="Your full name" class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                  </label>
+
+                  <!-- Company Name -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Company Name</span>
+                    <input type="text" name="company" placeholder="Organization or firm name" class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                  </label>
+
+                  <!-- Phone -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Phone</span>
+                    <input type="tel" name="phone" required inputmode="tel" placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                  </label>
+
+                  <!-- Email -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+                    <input type="email" name="email" required inputmode="email" placeholder="you@company.com" class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                  </label>
+                </div>
+
+                <!-- Service Required -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Service Required</span>
+                  <select name="service" class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                    <option value="CNC Machining">CNC Machining</option>
+                    <option value="Precision Job Work">Precision Job Work</option>
+                    <option value="Engineering Solutions">Engineering Solutions</option>
+                    <option value="Custom Components">Custom Components</option>
+                  </select>
+                </label>
+
+                <!-- Project Details -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Project Details</span>
+                  <textarea name="details" rows="4" placeholder="Describe material grade, tolerances, batch quantity, or delivery timeline..." class="w-full px-4 py-3 rounded-sm border border-outline-variant bg-surface text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-deep-navy focus:ring-1 focus:ring-deep-navy"></textarea>
+                </label>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-2">
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-sm bg-industrial-orange text-on-industrial-orange hover:bg-industrial-orange-hover shadow-sm transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Enquiry</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">send</span>
+                  </button>
+
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Direct response from our Bhiwadi engineering desk.
+                  </span>
+                </div>
+
+                <!-- Inline Confirmation Message -->
+                <div id="form-confirmation" hidden class="p-4 rounded-sm bg-success text-on-success flex items-center gap-3">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">
+                    Thank you. Your enquiry has been recorded for B.S.R. Engineering Works.
+                  </span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SECTION 8 — FOOTER -->
+    <footer class="bg-deep-navy text-on-deep-navy border-t border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-14 border-b border-dark-outline">
+          <!-- Brand & Description -->
+          <div class="md:col-span-5 flex flex-col gap-5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-sm bg-industrial-orange flex items-center justify-center text-on-industrial-orange shrink-0">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 4H14L20 10V20H4V4Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter"></path>
+                  <circle cx="11" cy="13" r="3" stroke="currentColor" stroke-width="2.2"></circle>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-on-deep-navy tracking-wide uppercase">
+                  B.S.R. ENGINEERING WORKS
+                </span>
+                <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface-variant">
+                  BHIWADI, INDIA
+                </span>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant max-w-sm text-pretty">
+              Precision CNC machining, engineering solutions, and industrial job-work services based in Bhiwadi, Rajasthan, India.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-deep-navy uppercase tracking-wider mb-1">Quick Links</span>
+            <a href="#home" data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant hover:text-industrial-orange transition-colors duration-state-change">Home</a>
+            <a href="#about" data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant hover:text-industrial-orange transition-colors duration-state-change">About Us</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant hover:text-industrial-orange transition-colors duration-state-change">Services</a>
+            <a href="#infrastructure" data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant hover:text-industrial-orange transition-colors duration-state-change">Infrastructure</a>
+            <a href="#contact" data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant hover:text-industrial-orange transition-colors duration-state-change">Contact</a>
+          </div>
+
+          <!-- Contact Information Placeholders -->
+          <div class="md:col-span-4 flex flex-col gap-3.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-deep-navy uppercase tracking-wider mb-1">Contact Information</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant">
+              RIICO Industrial Area, Bhiwadi, Rajasthan 301019, India
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant tabular-nums">
+              Phone: +91 98XXX XXXXX
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-dark-surface-variant">
+              Email: enquiry@bsrengineeringworks.in
+            </span>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-surface-variant">
+            © 2026 B.S.R. Engineering Works. All rights reserved.
+          </span>
+          <span data-design-text-token="label-mono" class="font-body text-label-mono text-on-dark-surface-variant">
+            PRECISION CNC &amp; INDUSTRIAL JOB-WORK
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        var mobileLinks = menu.querySelectorAll('a');
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener('click', function () {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        }
+      }
+
+      var form = document.getElementById('enquiry-form');
+      var confirmation = document.getElementById('form-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmation.removeAttribute('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
